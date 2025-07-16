@@ -40,9 +40,9 @@
 - [ ] Evidence of software engineering process
   - [ ] Requirements
   - [ ] Architecture models
-    - [ ] Top-level architecture
+    - [x] Top-level architecture
     - [ ] Use-case diagramm
-    - [ ] Analysis object model
+    - [x] Analysis object model
 - [ ] Tests run automatically in CI and cover key functionality
 
 ## 7. Documentation
