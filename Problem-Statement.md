@@ -1,5 +1,3 @@
-# Problem Statement
-
 ## Main Functionality
   - Lecture/Course scheduling tool for creating a conflictless semester plan based on the user's preferences
   - Aggregate course information from TUM services
