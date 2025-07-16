@@ -43,7 +43,7 @@
     - [ ] Analysis object model
       - [ ] GenAI
       - [x] Scraper
-      - [ ] Schedule-Manager
+      - [x] Schedule-Manager
       - [ ] Embedding-Bridge
 - [x] Tests run automatically in CI and cover key functionality
 
