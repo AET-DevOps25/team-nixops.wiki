@@ -24,4 +24,7 @@ The schedule-manager further simplifies the data, but uses an ephemeral store to
 
 <img alt="schedule-manager-model" src="https://github.com/user-attachments/assets/d4b69fb7-d328-41da-95b2-1e8db17049c0" />
 
+For the calendar the data is flattened into a single list of Appointments:
+
+<img alt="schedule-manager-model2" src="https://github.com/user-attachments/assets/5b4466db-fbc5-4b86-9957-fc720550c972" />
 
