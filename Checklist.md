@@ -62,8 +62,8 @@
   - [ ] Custom-operators
   - [ ] Auto-scaling
 - [x] Full RAG pipeline - milvus as part of core feature set
-- [ ] Observability
-  - [x] Log aggregation - !! double check completeness !!
+- [x] Observability
+  - [x] Log aggregation
 - [x] Beatiful, original UI or impactful project topic
   - [x] Beatiful UI
   - [x] Original UI
