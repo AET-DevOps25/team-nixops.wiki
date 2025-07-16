@@ -22,4 +22,8 @@ Getting the data requires combining data scraped continuously and on-demand from
 
 The schedule-manager simplifies the data even further:
 
+<img alt="schedule-manager-model" src="https://github.com/user-attachments/assets/96541c2c-0e8c-4cd8-abb3-cb25641310ca" />
+
+
+
 
