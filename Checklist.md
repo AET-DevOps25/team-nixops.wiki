@@ -41,10 +41,8 @@
     - [x] Top-level architecture
     - [ ] Use-case diagramm
     - [ ] Analysis object model
-      - [ ] GenAI
       - [x] Scraper
       - [x] Schedule-Manager
-      - [ ] Embedding-Bridge
 - [x] Tests run automatically in CI and cover key functionality
 
 ## 7. Documentation
