@@ -27,7 +27,7 @@
 ## 5. Monitoring & Observability
 - [x] Prometheus integrated and collecting meaningful metrics - !! double check !!
 - [ ] Grafana dashboards for system behavior visualization
-- [ ] At least one alert rule set up
+- [x] At least one alert rule set up
 
 ## 6. Testing & Structured Engineering Process
 - [ ] Test cases
