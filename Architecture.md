@@ -20,7 +20,7 @@ Getting the data requires combining data scraped continuously and on-demand from
 
 ### Data Model
 
-The schedule-manager simplifies the data even further:
+The schedule-manager simplifies the data even further, but uses an ephemeral schedule store to only store schedules as long as needed:
 
 <img alt="schedule-manager-model" src="https://github.com/user-attachments/assets/96541c2c-0e8c-4cd8-abb3-cb25641310ca" />
 
