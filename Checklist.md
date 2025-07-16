@@ -31,19 +31,21 @@
 
 ## 6. Testing & Structured Engineering Process
 - [ ] Test cases
-  - [ ] Server
-    - [x] Scraper
-    - [ ] Schedule-manager
-    - [ ] Embedding-bridge
-    - [ ] Client
+  - [x] Scraper
+  - [ ] Schedule-manager
+  - [ ] Embedding-bridge
   - [ ] GenAI
 - [ ] Evidence of software engineering process
   - [ ] Requirements
   - [ ] Architecture models
     - [x] Top-level architecture
     - [ ] Use-case diagramm
-    - [x] Analysis object model
-- [ ] Tests run automatically in CI and cover key functionality
+    - [ ] Analysis object model
+      - [ ] GenAI
+      - [x] Scraper
+      - [ ] Schedule-Manager
+      - [ ] Embedding-Bridge
+- [x] Tests run automatically in CI and cover key functionality
 
 ## 7. Documentation
 - [x] README.md
