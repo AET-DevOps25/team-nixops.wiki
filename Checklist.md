@@ -32,7 +32,7 @@
 ## 6. Testing & Structured Engineering Process
 - [ ] Test cases
   - [x] Scraper
-  - [ ] Schedule-manager
+  - [x] Schedule-manager
   - [ ] Embedding-bridge
   - [ ] GenAI
 - [ ] Evidence of software engineering process
