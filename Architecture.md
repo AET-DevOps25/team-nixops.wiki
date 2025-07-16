@@ -1,1 +1,1 @@
-<img alt="architecture" src="https://github.com/user-attachments/assets/b4cb88dc-1088-4606-86df-ed5e1df0a5e3" />
+<img alt="architecture" src="https://github.com/user-attachments/assets/7c51fa38-f6b4-4ab3-bc62-8f872ad6b959" />
