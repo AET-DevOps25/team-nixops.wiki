@@ -6,7 +6,7 @@
 
 ### Data Model
 
-The scraper exposes the scraped data in a very straightforward and simplified form, abstracting away most of the underlying complexity:
+The scraper exposes the scraped data in a very simplified form, abstracting away most of the underlying complexity:
 
 <img alt="scraper-model" src="https://github.com/user-attachments/assets/a5714561-b141-4fd5-9d24-a53f347e19a6" />
 
