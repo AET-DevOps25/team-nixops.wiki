@@ -52,9 +52,9 @@
   - [x] Architecture overview
   - [x] Usage guide
   - [ ] Clear mapping of responsibilities
-  - [x] Documentation of CI/CD setup, and GenAI usage included
-  - [x] API-driven deployment
-  - [ ] Monitoring instructions
+ - [x] Documentation of CI/CD setup, and GenAI usage included
+ - [x] API-driven deployment
+ - [ ] Monitoring instructions
 
 ## Bonus
 - [ ] Advances Kubernetes
