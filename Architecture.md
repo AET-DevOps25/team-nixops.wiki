@@ -4,4 +4,6 @@
 
 ## Scraper
 
+<img alt="scraper-dataflow" src="https://github.com/user-attachments/assets/e7cfcf7e-bc95-490c-8909-5669d5981650" />
+
 ### Analysis Object Model
