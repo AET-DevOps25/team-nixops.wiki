@@ -4,6 +4,10 @@
 
 ## Scraper
 
+### Data Model
+
+<img alt="scraper-model" src="https://github.com/user-attachments/assets/a5714561-b141-4fd5-9d24-a53f347e19a6" />
+
 ### Data Ingestion
 
 <img alt="scraper-dataflow" src="https://github.com/user-attachments/assets/e7cfcf7e-bc95-490c-8909-5669d5981650" />
