@@ -33,7 +33,7 @@
 - [ ] Test cases
   - [x] Scraper
   - [x] Schedule-manager
-  - [ ] Embedding-bridge
+  - [x] Embedding-bridge
   - [ ] GenAI
 - [ ] Evidence of software engineering process
   - [ ] Requirements
