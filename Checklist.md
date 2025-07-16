@@ -40,7 +40,7 @@
   - [ ] Architecture models
     - [x] Top-level architecture
     - [ ] Use-case diagramm
-    - [ ] Analysis object model
+    - [x] Analysis object model
       - [x] Scraper
       - [x] Schedule-Manager
 - [x] Tests run automatically in CI and cover key functionality
