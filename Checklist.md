@@ -36,7 +36,6 @@
     - [ ] Schedule-manager
     - [ ] Embedding-bridge
     - [ ] Client
-    - [ ] GenAI
   - [ ] GenAI
 - [ ] Evidence of software engineering process
   - [ ] Requirements
