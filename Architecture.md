@@ -12,6 +12,8 @@ The scraper exposes the scraped data in a very simplified form, abstracting away
 
 ### Data Ingestion
 
+Getting the data requires combining data scraped continuously and on-demand from both [TUMOnline (Campus API)](https://campus.tum.de/tumonline/) and the [TUM Nat Webservices (Nat API)](https://api.srv.nat.tum.de/public)
+
 <img alt="scraper-dataflow" src="https://github.com/user-attachments/assets/e7cfcf7e-bc95-490c-8909-5669d5981650" />
 
 ### Analysis Object Model
