@@ -18,3 +18,8 @@ Getting the data requires combining data scraped continuously and on-demand from
 
 ## Schedule-Manager
 
+### Data Model
+
+The schedule-manager simplifies the data even further:
+
+
