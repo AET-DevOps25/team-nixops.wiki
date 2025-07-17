@@ -30,11 +30,11 @@
 - [x] At least one alert rule set up
 
 ## 6. Testing & Structured Engineering Process
-- [ ] Test cases
+- [x] Test cases
   - [x] Scraper
   - [x] Schedule-manager
   - [x] Embedding-bridge
-  - [ ] GenAI
+  - [x] GenAI
 - [ ] Evidence of software engineering process
   - [ ] Requirements
   - [ ] Architecture models
