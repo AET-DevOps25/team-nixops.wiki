@@ -67,10 +67,10 @@
   - [x] Beatiful UI
   - [x] Original UI
   - [x] Impactful project topic
-- [ ] Advanced monitoring setup
+- [x] Advanced monitoring setup
   - [x] Custom prometheus exporters
-  - [ ] Grafana
+  - [x] Grafana
     - [x] Imports
-    - [ ] Dashboard
+    - [x] Dashboard
 
 
