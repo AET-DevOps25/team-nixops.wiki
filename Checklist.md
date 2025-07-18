@@ -22,7 +22,7 @@
 - [x] CI pipeline with build, test, and Docker image generation via GitHub Action
 - [x] CD pipeline set up to automatically deploy to Kubernetes on main merge
 - [x] Deployment works on our infrastructure (Rancher)
-- [ ] Deployment works on Cloud (AWS)
+- [x] Deployment works on Cloud (AWS)
 
 ## 5. Monitoring & Observability
 - [x] Prometheus integrated and collecting meaningful metrics - !! double check !!
