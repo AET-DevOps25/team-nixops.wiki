@@ -59,7 +59,7 @@
 - [ ] Advances Kubernetes
   - [x] Self-healing
   - [ ] Custom-operators
-  - [ ] Auto-scaling
+  - [x] Auto-scaling
 - [x] Full RAG pipeline - milvus as part of core feature set
 - [x] Observability
   - [x] Log aggregation
