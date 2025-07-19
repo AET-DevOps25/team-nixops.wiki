@@ -30,9 +30,19 @@ For the calendar the data is flattened into a single list of Appointments:
 
 ## GenAI
 
+### Technology
+The GenAI microservice makes use of Langgraph & Langchain to facilitate purpose-driven LLM interaction. Coupled with Redis as a conversation state backend we can ensure a high-performance during peak usage hours.
+
+In cooperation with the scraper microservice, this microservice embeds and stores data in the Milvus VectorDB which is later used by a retrieval tool in the LLM graph. By applying this RAG approach, users are able to search for up-to-date information contained in the TUM course/module database.
+
 ### Graph Structure
 
-The LLM agent follows a predefined graph structure to conduct reasoning on the users request and acts accordingly
+The LLM agent follows a predefined graph structure to conduct reasoning on the users request and acts accordingly. The agent is able to make use of a catalog of tools to fulfill the user's demands:
+- retrieve_modules
+- add_module_to_schedule
+- remove_module_from_schedule
+- get_schedule
+
+In case the results returned by retrieve_modules — the VectorDB query tool — are not relevant to the user's question, the LLM agent rephrases the query and tries again. The schedule management tools (add_module_to_schedule, remove_module_from_schedule, get_schedule) can then be used to add the courses to the schedule, if so desired.
 
 ![LlmGraph](https://github.com/user-attachments/assets/9bb0b763-fb5b-4171-bc9f-a115eed6c90c)
-
