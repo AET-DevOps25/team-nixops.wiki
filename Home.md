@@ -28,3 +28,11 @@ For the calendar the data is flattened into a single list of Appointments:
 
 <img alt="schedule-manager-model2" src="https://github.com/user-attachments/assets/5b4466db-fbc5-4b86-9957-fc720550c972" />
 
+## GenAI
+
+### Graph Structure
+
+The LLM agent follows a predefined graph structure to conduct reasoning on the users request and acts accordingly
+
+![LlmGraph](https://github.com/user-attachments/assets/9bb0b763-fb5b-4171-bc9f-a115eed6c90c)
+
