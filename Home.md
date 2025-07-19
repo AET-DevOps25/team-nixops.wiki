@@ -31,7 +31,7 @@ For the calendar the data is flattened into a single list of Appointments:
 ## GenAI
 
 ### Technology
-The GenAI microservice makes use of Langgraph & Langchain to facilitate purpose-driven LLM interaction. Coupled with Redis as a conversation state backend we can ensure a high-performance during peak usage hours.
+The GenAI microservice makes use of Langgraph & Langchain to facilitate purpose-driven LLM interaction. Coupled with FastAPI, a blazingly fast web framework, and Redis as a conversation state backend we can ensure a high-performance during peak usage hours.
 
 In cooperation with the scraper microservice, this microservice embeds and stores data in the Milvus VectorDB which is later used by a retrieval tool in the LLM graph. By applying this RAG approach, users are able to search for up-to-date information contained in the TUM course/module database.
 
