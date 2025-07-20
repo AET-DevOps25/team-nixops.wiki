@@ -11,6 +11,7 @@ scalable monitoring approaches, self-identifying pods allow differentiation betw
 alloy: loki, prometheus, node exporter combined 
 → avoid service detection which would require the Prometheus Operator
 → pushes data to centralized Prometheus instance
+-> each metric labelled by job (genai, scraper,...) and environment (pod name) => allows for fine-grained forensics in case of unknown system failure
 open telemetry: provide insights in the highly complex inner workings of each microservice
 
 ## Deployments
