@@ -49,7 +49,7 @@ The LLM agent follows a predefined graph structure to conduct reasoning on the u
 
 In case the results returned by retrieve_modules — the VectorDB query tool — are not relevant to the user's question, the LLM agent rephrases the query and tries again. The schedule management tools (add_module_to_schedule, remove_module_from_schedule, get_schedule) can then be used to add the courses to the schedule, if so desired.
 
-![LlmGraph](https://github.com/user-attachments/assets/9bb0b763-fb5b-4171-bc9f-a115eed6c90c)
+![langgraph](https://github.com/user-attachments/assets/b297d61d-bea7-4f40-a35c-d8ead7c5f7a9)
 
 ### Embedding
 
