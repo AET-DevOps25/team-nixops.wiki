@@ -1,6 +1,7 @@
 ## Kubernetes
 separation services & db into different pods -> easy autoscaling and re-deployment
-![deploy](https://github.com/user-attachments/assets/bfa5c479-97dd-44f0-8d91-6d01cb126ba9)
+![deployment](https://github.com/user-attachments/assets/9aa67018-4fc5-4dbb-93e2-69ff431ed247)
+
 
 ### Autoscaling
 Using the built-in Kubernetes Horizontal Pod Autoscaler (HPA), we are able to handle high-load situations by scaling according to the Pods' average CPU usage. While scaling using the Prometheus adapter would offer even further scaling possibilities, it was sadly not possible to do so due to Kubernetes Cluster privilege issues. This would have, for example, enabled scaling of the embedding bride micro service according to the load of the Milvus VectorDB.
