@@ -36,6 +36,11 @@ For the calendar the data is flattened into a single list of Appointments:
 
 ## Embedding-Bridge
 
+- Pulls data from the scraper and genai
+- Determines which courses need to be embedded
+- Sends data to genai and triggers a new embedding job
+- Monitors the running embedding
+
 <img alt="embedding-bridge_dark" src="https://github.com/user-attachments/assets/2bee3832-e254-4dd8-931b-ad661072dcf5" />
 
 ## GenAI
