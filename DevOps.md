@@ -14,7 +14,7 @@ Using the built-in Kubernetes Horizontal Pod Autoscaler (HPA), we are able to ha
 
 Since our pods are engineered in a way to handle autoscaling using the HPA, any monitoring approaches must be able to handle these circumstances. We deployed Grafana Alloy, the successor to Grafana Promtail, on a per-pod basis to collect telemetry and logs. Alloy is a multi-purpose tool and combines Promtail, Prometheus, Node Exporter,... in one application. The collected data can then be pushed to collector services in the monitoring namespace. This allows for self-identifying pods and aids differentiation between metrics jobs and pods. Using Promtail the regular way would have been difficult in our restricted environment, as we were not able to install the Prometheus Operator due to access right restrictions. Each metric is labelled by job (genai, scraper,...) and environment (pod name), which allows for fine-grained forensics in case of an unknown system failure.
 
-We use Open Telemetry to provide insights in the highly complex inner workings of each micro service. The metrics are collected by Alloy and forwarded to Prometheus. Alerts are triggered by Grafana and sent using [ntfy](https://github.com/binwiederhier/ntfy) to the alerts topic.
+We use Open Telemetry to provide insights in the highly complex inner workings of each micro service. The metrics are collected by Alloy and forwarded to Prometheus. Alerts are triggered by Grafana and sent to the alerts topic using [ntfy](https://github.com/binwiederhier/ntfy).
 
 ## Deployments
 
