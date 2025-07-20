@@ -29,7 +29,7 @@ Getting the data requires combining data scraped continuously and on-demand from
 
 The schedules managed for each user are temporary and expire after a certain time of not being accessed:
 
-<img alt="schedule-manager-dark" src="https://github.com/user-attachments/assets/0b55d047-a271-4164-8320-34119d723a9d" />
+<img alt="schedule-manager-dark" src="https://github.com/user-attachments/assets/f5dad3fe-2fe6-4712-951e-c9c92b1d24c0" />
 
 ### Data Model
 
