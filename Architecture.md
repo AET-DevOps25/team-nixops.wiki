@@ -18,6 +18,8 @@ Getting the data requires combining data scraped continuously and on-demand from
 
 ## Schedule-Manager
 
+<img alt="schedule-manager-dark" src="https://github.com/user-attachments/assets/0b55d047-a271-4164-8320-34119d723a9d" />
+
 ### Data Model
 
 The schedule-manager further simplifies the data, but uses an ephemeral store to only store schedules as long as needed:
