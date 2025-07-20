@@ -4,6 +4,10 @@
 
 ## Scraper
 
+- Fetches course data by combining different TUM APIs
+- Establishes connection between study programs and courses
+- Abstracts away most of the complexity of the TUM database system
+
 ### Data Model
 
 The scraper exposes the scraped data in a very simplified form, abstracting away most of the underlying complexity:
