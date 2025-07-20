@@ -28,6 +28,10 @@ For the calendar the data is flattened into a single list of Appointments:
 
 <img alt="schedule-manager-model2" src="https://github.com/user-attachments/assets/5b4466db-fbc5-4b86-9957-fc720550c972" />
 
+## Embedding-Bridge
+
+<img alt="embedding-bridge_dark" src="https://github.com/user-attachments/assets/2bee3832-e254-4dd8-931b-ad661072dcf5" />
+
 ## GenAI
 
 ### Technology
