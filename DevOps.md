@@ -7,6 +7,56 @@ Using the built-in Kubernetes Horizontal Pod Autoscaler (HPA), we are able to ha
 ## Monitoring
 scalable monitoring approaches, self-identifying pods allow differentiation between metrics jobs and pods
 alloy: loki, prometheus, node exporter combined 
--> avoid service detection which would require the Prometheus Operator
--> pushes data to centralized Prometheus instance
+→ avoid service detection which would require the Prometheus Operator
+→ pushes data to centralized Prometheus instance
 open telemetry: provide insights in the highly complex inner workings of each microservice
+
+## Deployments
+
+Initial provisioning is handled by terraform:
+- We create modules to easily switch out providers in an attempt to prevent "vendor lock-in".
+- We also provision admin access with a separate module.
+- terraform generates persistent files to hand of continuous deployment to nix
+
+Continuous deployment is handled by nix:
+- Nix can rebuild infra-structure reproducibly (if it runs, it runs forever)
+- Nix pins dependencies in commits, reverting the configuration truly reverts the state of infrastructure.
+- Nix also allows us to define reproducible integration tests.
+
+## Developement Shells:
+
+We use devenv, a nix based tool, to create reproducible cross-plattform developement environments.
+
+Cross-plattform referst to plattforms supported by nix itself.
+
+The developement shell may:
+- Expose scripts and programs in path.
+- Automatically run tasks.
+- Set environment variables
+
+## Testing
+
+We use integrated tools for any kind of testing.
+
+### Unit tests
+**Kotlin**:\
+All Kotlin projects utilize JUnit tests started by gradle. Some of these tests related to OpenAPI may be automatically generated at build-time.
+
+**Python**:\
+All Python projects utilize Pytest. These are explicitly run at the nix build process and thus also neatly integrated into our CI.
+
+### Integration test
+
+Integration tests are all handled by Nix. This includes:
+- Testing modules for infrastructure
+- Deploying main to our test server
+- Running scripted integration tests using NixosTest and Python
+
+### Continuous Integration/Deployment
+
+All tests and deployments are orchestrated using GitHub actions.
+Our main pipeline can be summarized as.
+
+Build microservices → Deploy to test server → Integration tests → Check for new versions → Deploy to staging
+
+In this pipeline, docker images will be released as latest or with versions when applicable.
