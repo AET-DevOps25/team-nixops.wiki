@@ -1,1 +1,1 @@
-Welcome to the TUM Scheduler Wiki. For further info navigate to [[Architecture]] or [[Devops]] subpages.
+Welcome to the TUM Scheduler Wiki. For further info navigate to [[Architecture]] or [[DevOps]] subpages.
