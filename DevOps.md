@@ -52,7 +52,7 @@ Integration tests are all handled by Nix. This includes:
 - Deploying main to our test server
 - Running scripted integration tests using NixosTest and Python
 
-### Continuous Integration/Deployment
+## Continuous Integration/Deployment
 
 All tests and deployments are orchestrated using GitHub actions.
 Our main pipeline can be summarized as.
