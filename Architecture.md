@@ -22,6 +22,11 @@ Getting the data requires combining data scraped continuously and on-demand from
 
 ## Schedule-Manager
 
+- Used by the [genai service](#genai) with tool-calls
+- Supports creating and editing schedules
+- Pulls course data from the [scraper](#scraper)
+- Creates schedules and associated appointments for the calendar in the [client](#client)
+
 <img alt="schedule-manager-dark" src="https://github.com/user-attachments/assets/0b55d047-a271-4164-8320-34119d723a9d" />
 
 ### Data Model
