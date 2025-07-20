@@ -46,7 +46,7 @@ For the calendar the data is flattened into a single list of Appointments:
 - Sends data to [genai](#genai) and triggers a new embedding job
 - Monitors the running embedding
 
-The embedding bridge makes embedding easily scalable, by simply increasing the number of embedding-bridge instances:
+The embedding-bridge makes embedding easily scalable, by simply increasing the number of embedding-bridge instances:
 
 <img alt="embedding-bridge_dark" src="https://github.com/user-attachments/assets/2bee3832-e254-4dd8-931b-ad661072dcf5" />
 
