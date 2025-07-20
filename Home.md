@@ -1,1 +1,1 @@
-Welcome to the TUM Scheduler Wiki. For further info navigate to the [[Architecture]], [[DevOps]], [[Problem Statement]] or [[Use-Case-Diagram]] subpages.
+Welcome to the TUM Scheduler Wiki. For further info navigate to the [[Architecture]], [[DevOps]], [[Problem Statement]] or [[Use‐Case-Diagram]] subpages.
