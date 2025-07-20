@@ -24,7 +24,7 @@ Getting the data requires combining data scraped continuously and on-demand from
 
 - Used by the [genai service](#genai) with tool-calls
 - Supports creating and editing schedules
-- Pulls course data from the [scraper](#scraper)
+- Pulls course data from the [scraper service](#scraper)
 - Creates schedules and associated appointments for the calendar in the [client](#client)
 
 <img alt="schedule-manager-dark" src="https://github.com/user-attachments/assets/0b55d047-a271-4164-8320-34119d723a9d" />
@@ -41,9 +41,9 @@ For the calendar the data is flattened into a single list of Appointments:
 
 ## Embedding-Bridge
 
-- Pulls data from the scraper and genai
+- Pulls data from the [scraper](#scraper) and [genai](#genai) services
 - Determines which courses need to be embedded
-- Sends data to genai and triggers a new embedding job
+- Sends data to [genai](#genai) and triggers a new embedding job
 - Monitors the running embedding
 
 <img alt="embedding-bridge_dark" src="https://github.com/user-attachments/assets/2bee3832-e254-4dd8-931b-ad661072dcf5" />
