@@ -27,6 +27,8 @@ Getting the data requires combining data scraped continuously and on-demand from
 - Pulls course data from the [scraper service](#scraper)
 - Creates schedules and associated appointments for the calendar in the [client](#client)
 
+The schedules managed for each user are temporary and expire after a certain time of not being accessed:
+
 <img alt="schedule-manager-dark" src="https://github.com/user-attachments/assets/0b55d047-a271-4164-8320-34119d723a9d" />
 
 ### Data Model
