@@ -1,5 +1,9 @@
 ## Kubernetes
-separation services & db into different pods -> easy autoscaling and re-deployment
+
+All Kubernetes deployments are managed by one centralized Helm chart, which is split into two namespaces. The default namespace contains all pods required for the operation of this project. The monitoring namespace houses all monitoring infrastructure to observe the state of the pods in the default namespace.
+
+Stateful Kubernetes deployments are separated into service and DB pods. The service pods themselves are therefore "stateless" an can be autoscaled. This also aids easy re-deployment of pods which rely on data in PVCs.
+
 ![deployment](https://github.com/user-attachments/assets/9aa67018-4fc5-4dbb-93e2-69ff431ed247)
 
 
@@ -13,6 +17,7 @@ alloy: loki, prometheus, node exporter combined
 → pushes data to centralized Prometheus instance
 -> each metric labelled by job (genai, scraper,...) and environment (pod name) => allows for fine-grained forensics in case of unknown system failure
 open telemetry: provide insights in the highly complex inner workings of each microservice
+alerts using ntfy (https://github.com/binwiederhier/ntfy)
 
 ## Deployments
 
